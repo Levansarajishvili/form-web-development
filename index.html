@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  
+  <div class="form">
+
+  <h1>Web-development course Survey form</h1> 
+  <p>Thank you for taking the time to help us improve the platform</p>
+  
+  <form action="" method="get">
+   
+    <fieldset class="fieldset1">
+    <legend>Personal info</legend>
+    <label for="name">Name</label>
+    <input type="text" placeholder="Name" id="name" disabled>
+    <label for="email">Email</label>
+    <input type="email" placeholder="Email" id="email" autofocus required>
+    <label for="age">Age</label>
+    <input type="text" placeholder="Age" id="age" value="28" readonly>
+   </fieldset>
+
+   
+   <fieldset class="fieldset2">
+    <legend>Assesss lecture</legend>
+    <p>Which option best describes your current role?</p>
+    <select>
+    <option>Select current role</option>
+    <option>Front-end developer</option>
+    <option>Back-end developer</option>
+    <option>Digital designer</option>
+    <option>Graphic designer</option>
+    <option>Digital media manager</option>
+    </select>
+    
+    
+    
+    <p>Would you recommend this program to a friend?</p>
+    
+    <input type="radio" id="devinitely" name="recommend">
+    <label for="definitely">Definitely</label><br>
+    <input type="radio" id="maybe" name="recommend">
+    <label for="maybe">Maybe</label><br>
+    <input type="radio" id="not" name="recommend">
+    <label for="not">Not sure</label>
+    
+    
+    <p>What is your favorite feature of program?</p>
+    <select>
+    <option>Select an option</option>
+    <option>React</option>
+    <option>Python</option>
+    <option>Google</option>
+    <option>Machine learning</option>
+    <option>Digital media manager</option>
+    </select>
+
+   </fieldset>
+    
+   <fieldset class="fieldset3">
+    <legend>Feedback for improvement</legend>
+    <p>What whould you like to see improved?</p>
+    <input type="checkbox" id="resources1" name="Front">
+    <label for="resources1">Front-end Projects</label><br>
+    <input type="checkbox" id="resources2" name="Front">
+    <label for="resources2">Back-end Projects</label><br>
+    <input type="checkbox" id="resources3" name="Front">
+    <label for="resources3">Data Visualization</label><br>
+    <input type="checkbox" id="resources4" name="Front">
+    <label for="resources4">Challenges</label><br>
+    <input type="checkbox" id="resources5" name="Front">
+    <label for="resources5">Open Source Community</label><br>
+    <input type="checkbox" id="resources6" name="Front">
+    <label for="resources6">Gitter help rooms</label><br>
+    <input type="checkbox" id="resources7" name="Front">
+    <label for="resources7">Videos</label><br>
+    <input type="checkbox" id="resources8" name="Front">
+    <label for="resources8">City Meetups</label><br>
+    <input type="checkbox" id="resources9" name="Front">
+    <label for="resources9">Wiki</label><br>
+    <input type="checkbox" id="resources10" name="Front">
+    <label for="resources10">Forum</label><br>
+    <input type="checkbox" id="resources11" name="Front">
+    <label for="resources11">Additional Courses</label>
+   </fieldset> 
+   
+   <fieldset class="fieldset4">
+    <legend>Detail suggestion</legend>
+    <p>What whould you like to see improved?</p>
+    <textarea placeholder="Enter your comment here..."></textarea>
+   </fieldset>
+
+   <button type="submit">Submit</button>
+
+  </form>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ 
+.form {
+    background-image: url(./team.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: auto;
+    padding-top: 20px;
+    padding-bottom: 50px;
+    text-align: center;
+    color: #ffff;
+
+}
+
+.form h1 {
+    font-size: 44px;
+    font-weight: 700;
+    color: #ffff;
+    margin-bottom: 10px;
+}
+
+.form p {
+    font-size: 14px;
+    font-weight: 700;
+    color: #ffff;
+    margin-bottom: 15px;
+}
+
+.form form {
+    width:450px;
+    height: 1250px;
+    background-color: rgba(10, 10, 90, 0.733);
+    margin: auto;
+    font-size: 12px;
+    font-weight: 700;
+    color:#ffff;
+    padding: 30px;
+}
+
+.form:hover form {
+    animation-name: form;
+    animation-duration: 4s;
+    animation-iteration-count: 1;
+    animation-play-state:running;
+    animation-timing-function: linear;
+    animation-direction: alternate;
+  }
+
+  @keyframes form {
+    0% {
+        transform: translateY(-380px);
+        opacity:0;
+    }
+    25% {
+        transform: translateY(-330px);
+        opacity: 25%;
+    }
+    
+    50% {
+        transform: translateY(-230px);
+        opacity: 50%;
+    }
+
+    75% {
+        transform: translateY(-130px);
+        opacity: 75%;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 100%;
+    }
+}
+
+.form form .fieldset1 {
+    border: none;
+    width: 390px;
+    border-top: 3px solid grey;
+    padding: 15px 15px;
+    text-align: left;
+}
+
+.form form .fieldset1 legend {
+    text-align: center;
+    font-size: 18px;
+}
+
+.form form .fieldset1 label {
+    float: left;
+    margin-left: 20px;
+    margin-bottom: 7px;
+}
+
+.form form .fieldset1 input {
+    width: 360px;
+    height: 18px;
+    margin-bottom: 20px;
+}
+
+.form form .fieldset2 {
+    border: none;
+    width: 390px;
+    border-top: 3px solid grey;
+    padding: 15px 15px;
+    text-align: left;
+}
+
+.form form .fieldset2 legend {
+    text-align: center;
+    font-size: 18px;
+}
+
+.form form .fieldset2 select {
+    width: 360px;
+    height: 18px;
+    margin-bottom: 10px;
+}
+
+.form form .fieldset2 label, input {
+    margin-bottom: 20px;
+}
+
+.form form .fieldset3 {
+    border: none;
+    width: 390px;
+    border-top: 3px solid grey;
+    padding: 15px 15px;
+    text-align: left;
+}
+
+.form form .fieldset3 legend {
+    text-align: center;
+    font-size: 18px;
+}
+
+.form form .fieldset4 {
+    border: none;
+    width: 390px;
+    border-top: 3px solid grey;
+    padding: 15px 15px;
+    text-align: left;
+}
+
+.form form .fieldset4 legend {
+    text-align: center;
+    font-size: 18px;
+}
+
+.form form .fieldset4 textarea {
+    width: 360px;
+    height: 100px;
+    resize: none;
+}
+
+.form form button {
+    width: 360px;
+    height: 30px;
+    border:none;
+    background-color: rgb(16, 197, 16);
+    margin: auto;
+}
